@@ -37,3 +37,6 @@ locke_sightings.dat
 # Per-install HTTPS certificate (generated on first run; never commit)
 /resources/key.pem
 /resources/cert.pem
+
+# local licence data, never commit
+licenses.json
