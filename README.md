@@ -149,3 +149,15 @@ AddCallback("my_filter", "OnVarlist", function(varlist, netid)
     return false
 end)
 ```
+
+## License
+
+Copyright (C) 2026 Skript (xSkriptx)
+
+This project is licensed under the **GNU Affero General Public License v3.0**. See [LICENSE](LICENSE).
+
+You can use, change and share it, including commercially, but if you distribute it or run a modified
+version as a service, you must release your full source code under AGPL-3.0 too and keep this copyright notice.
+
+Earlier versions were released under the MIT license and stay available under it; see
+[LICENSE-MIT-PRIOR](LICENSE-MIT-PRIOR). Libraries in `lib/` and `third_party/` keep their own licenses.
